@@ -1,0 +1,195 @@
+/* リセット＆基本設定 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  color: #333;
+  line-height: 1.7;
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ヘッダー */
+.header {
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo a {
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #4a3525;
+}
+
+.nav ul {
+  display: flex;
+  gap: 24px;
+}
+
+.nav a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #8c6239;
+}
+
+/* メインビジュアル */
+.hero {
+  background: linear-gradient(rgba(30, 20, 10, 0.55), rgba(30, 20, 10, 0.55)),
+              url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  height: 75vh;
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+}
+
+.hero-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+.hero-content p {
+  font-size: 1.05rem;
+  margin-bottom: 32px;
+  opacity: 0.9;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  background-color: #8c6239;
+  color: #fff;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #6e4b2a;
+}
+
+/* 共通セクション */
+.section {
+  padding: 80px 0;
+}
+
+.bg-light {
+  background-color: #f9f7f5;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #4a3525;
+  margin-bottom: 40px;
+  letter-spacing: 1.5px;
+}
+
+.section-desc {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* メニューカード（グリッドレイアウト） */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  padding: 30px 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  color: #4a3525;
+  margin-bottom: 8px;
+}
+
+.card .price {
+  font-weight: bold;
+  color: #8c6239;
+  margin-bottom: 12px;
+}
+
+/* アクセス情報 */
+.access-info {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #f9f7f5;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.access-info p {
+  margin-bottom: 10px;
+}
+
+.access-info p:last-child {
+  margin-bottom: 0;
+}
+
+/* フッター */
+.footer {
+  background-color: #332419;
+  color: #fff;
+  text-align: center;
+  padding: 24px 0;
+  font-size: 0.85rem;
+}
+
+/* レスポンシブ調整（スマホ向け） */
+@media (max-width: 600px) {
+  .hero-content h2 {
+    font-size: 1.6rem;
+  }
+  .section {
+    padding: 60px 0;
+  }
+}
